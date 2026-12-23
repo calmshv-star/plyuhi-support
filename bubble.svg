@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" role="img">
+<defs>
+<linearGradient id="glass" x2=".3" y2="1"><stop stop-color="#f9feff" stop-opacity=".3"/><stop offset=".7" stop-color="#72e8ff" stop-opacity=".04"/><stop offset="1" stop-color="#79e7ff" stop-opacity=".8"/></linearGradient>
+<radialGradient id="egg" cx=".35" cy=".2" r=".86"><stop stop-color="#fff5a8"/><stop offset=".55" stop-color="#ffce2c"/><stop offset=".95" stop-color="#ff8d24"/></radialGradient>
+<radialGradient id="face" cy=".32" r=".8"><stop stop-color="#fff"/><stop offset=".65" stop-color="#fff6e3"/><stop offset="1" stop-color="#ffcb9c"/></radialGradient>
+<path id="glint" fill="#ffef80" stroke="#fff9cd" stroke-width="2" d="M0 -21 Q1 -2 17 0 Q1 2 0 21 Q-2 2 -17 0 Q-1 -2 0 -21Z"/>
+</defs>
+<ellipse cx="149" cy="239" rx="68" ry="8" fill="#0d1d94" opacity=".27"/>
+<g fill="url(#glass)" stroke="#cefdff" stroke-width="3"><circle cx="150" cy="117" r="104"/><circle cx="254" cy="193" r="17"/><circle cx="61" cy="207" r="10"/><circle cx="267" cy="48" r="7"/></g>
+<path d="M75 76 A80 80 0 0 1 124 36" stroke="white" opacity=".94" fill="none" stroke-width="11" stroke-linecap="round"/><circle cx="68" cy="94" r="5" fill="#fff"/>
+<g transform="rotate(-12 150 133)">
+<ellipse cx="181" cy="186" rx="12" ry="19" fill="#e86b25" transform="rotate(-25 181 186)"/><ellipse cx="119" cy="186" rx="12" ry="19" fill="#e86b25" transform="rotate(25 119 186)"/>
+<path fill="url(#egg)" d="M153 78 C166 18 201 37 170 73 C210 53 198 88 159 88Z"/>
+<path d="M98 132Q45 101 66 138 Q75 155 108 159 M198 138 Q243 93 237 128 Q237 160 193 161" fill="url(#egg)"/>
+<path d="M86 134 C85 42 211 44 214 132 Q217 193 148 193 Q80 193 86 134Z" fill="url(#egg)"/>
+<path d="M93 146C97 103 123 90 150 109 C185 91 206 112 209 146 C211 200 93 205 93 146Z" fill="url(#face)"/>
+<g fill="#321b50"><ellipse cx="126" cy="136" rx="8" ry="11"/><ellipse cx="177" cy="136" rx="8" ry="11"/></g>
+<g fill="#fff"><circle cx="124" cy="131" r="3.3"/><circle cx="175" cy="131" r="3.3"/></g>
+<g fill="#ff7885"><ellipse cx="111" cy="151" rx="10" ry="5"/><ellipse cx="191" cy="151" rx="10" ry="5"/></g>
+<path d="M140 145Q151 164 161 145" fill="#c9542b"/><path d="M139 145 Q150 131 162 145 Q151 152 139 145Z" fill="#ff8c26"/></g>
+<use href="#glint" x="226" y="46"/><use href="#glint" x="67" y="166"/><use href="#glint" x="19" y="73"/><use href="#glint" x="276" y="132"/></svg>
